@@ -22,7 +22,7 @@
     "test": "ava -v"
   },
   "dependencies": {
-    "axios": "^0.19.0"
+    "axios": "^1.18.1"
   },
   "devDependencies": {
     "ava": "^2.4.0",
